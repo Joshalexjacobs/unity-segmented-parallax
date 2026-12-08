@@ -2,8 +2,7 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="b14416d8-8a4d-49f6-af37-d303f2f6b6ec" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/Scripts/Segment.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Scripts/Segment.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Scripts/SegmentedParallaxController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Scripts/SegmentedParallaxController.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/README.md.meta" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
